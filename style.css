@@ -1,0 +1,137 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navbar{
+    background-color: #3b2a20;
+    padding: 15px 20px;
+    text-align: center;
+}
+.logo{
+    color: #f5c16c;
+    font-family:Georgia, serif;
+    font-size: 30px;
+    font-weight: bold;
+    margin-right: 18px;
+}
+.nav-links a{
+    color: white;
+    text-transform: uppercase;
+    text-decoration: none;
+    border: 1px solid #f5c16c ;
+    padding: 1px 5px ;
+    border-radius: 20px;
+    margin: 0px 4px;
+}
+.hero{
+    background-color:#c8742f ;
+    padding: 80px 0px;
+    text-align: center;
+    color: white;
+}
+.hero-small{
+    font-style: italic;
+
+}
+.hero-title{
+    font-size: 62px;
+    text-transform: uppercase;
+    font-family: Georgia, serif;
+    padding: 1px 10px;
+    margin: 10px;  
+
+}
+.hero-text{
+    font-size: 20px;
+    font-family: Georgia, serif;
+    margin-bottom: 30px;
+    
+    
+}
+.btn{
+    text-decoration: none;
+    text-transform: uppercase;
+    padding: 10px;
+    border: 1px solid  white;
+    color: white;
+    border-radius: 20px;
+    background-color: #3b2a20;
+    font-weight: bold;
+
+  
+    
+}
+
+.section{
+    text-align: center;
+   
+}
+.section-title{
+
+    border-bottom: 2px solid orange;
+    max-width: 120px;
+    margin: 50px auto;  
+}
+.about-text{
+    width: 900px;
+    font-size: 20px;
+    margin: 0px auto;
+}
+#menu{
+    background-color: #f6e6d3;
+    max-width: 900px;
+    max-height: 500px;
+    margin: 0px auto;
+    overflow-y:scroll;
+}
+.card{
+    height: 200px;
+    width: 250px;
+    margin: 10px;
+    background-color: aliceblue;
+    display: inline-block;
+}
+.card-icon{
+    height: 75px;
+    width: 75px;
+    background-color:#f6e6d3;
+    font-size: 40px;
+    margin:4px auto ;
+    border-radius: 50%;
+    padding-top:8px;
+    border: 4px dotted rgb(235, 182, 10);
+}
+.card-title{
+    margin: 10px;
+}
+.offer{
+    background-color: #c8742f;
+    text-align: center;
+}
+.offer-text{
+    font-size: 20px;
+    padding: 20px 0px;
+    border-top: 4px dotted red;
+    border-bottom: 4px dotted red;
+    margin: 20px;
+}
+.reviews-box{
+max-width: 600px;
+max-height: 200px;
+background-color:#f6e6d3;
+margin: 2px auto;
+overflow-y: scroll;
+}
+.reviews-box .review{
+    font-size: 24px;
+    border-left: 4px solid rgb(228, 68, 10);
+    margin: 10px;
+}
+.info-box{
+    height: 200px;
+    width: 250px;
+    border: 1px solid red;
+    display: inline-block;
+    margin: 15px;
+}
